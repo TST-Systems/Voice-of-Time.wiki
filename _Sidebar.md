@@ -2,4 +2,4 @@
 - [Client](https://github.com/TST-Systems/Voice-of-Time/wiki/Client)
 - [Server](https://github.com/TST-Systems/Voice-of-Time/wiki/Server)
 - [Core](https://github.com/TST-Systems/Voice-of-Time/wiki/Core)
-    - [Package](https://github.com/TST-Systems/Voice-of-Time/wiki/Package)
+    - [Package](Package-(VOTP))
