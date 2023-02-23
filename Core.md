@@ -3,7 +3,7 @@ The core is the base library for [client](Client) and [server](Server). It conta
 The core currently consists of the following features:
 - [Package](Package-(VOTP))
     - [Header](Header-(IVOTPHeader))
-    - Body
+    - [Body](Body-(IVOTPBody))
 - Data
     - Public client
     - Internal exception
