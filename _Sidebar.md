@@ -1,4 +1,4 @@
 - [Home](https://github.com/TST-Systems/Voice-of-Time/wiki)
-- [Client]()
-- [Server]()
-- [Core]()
+- [Client](https://github.com/TST-Systems/Voice-of-Time/wiki/Client)
+- [Server](https://github.com/TST-Systems/Voice-of-Time/wiki/Server)
+- [Core](https://github.com/TST-Systems/Voice-of-Time/wiki/Core)
