@@ -1,7 +1,7 @@
 The core is the base library for [client](https://github.com/TST-Systems/Voice-of-Time/wiki/Client) and [server](https://github.com/TST-Systems/Voice-of-Time/wiki/Server). It contains shared classes, methods, interfaces, and data types which are used in both sub-projects.
 
 The core currently consists of the following features:
-- Package
+- [Package](https://github.com/TST-Systems/Voice-of-Time/wiki/Package)
     - Header
     - Body
 - Data
