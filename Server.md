@@ -5,5 +5,4 @@ The server consists of the following features:
 - Connection listener
     - Connection handler
 - Client request handler
-- General DB
-- Message DB
+- DB
