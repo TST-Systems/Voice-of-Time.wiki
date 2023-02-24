@@ -12,7 +12,7 @@ The core currently consists of the following features:
 - Algorithms
     - [Base 36](Base-36)
     - [Loading bar](Loading-bar)
-- Text Chat
-    - Privat Chat
-    - Messages
-- Constants
+- [Text Chat](Text-Chat)
+    - [Privat Chat](Privat-Chat)
+    - [Messages](Messages)
+- [Constants](Constants)
