@@ -10,8 +10,8 @@ The core currently consists of the following features:
     - [Stash message](Stash-message)
     - [Public RSA](Public-RSA)
 - Algorithms
-    - Base 36
-    - Loading bar
+    - [Base 36](Base-36)
+    - [Loading bar](Loading-bar)
 - Text Chat
     - Privat Chat
     - Messages
