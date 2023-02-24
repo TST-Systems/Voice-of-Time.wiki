@@ -1,0 +1,1 @@
+The Text Chat class is the base class for all text-based chats. It is responsible for storing the messages correctly and sorting them by date.
