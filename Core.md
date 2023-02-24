@@ -6,7 +6,7 @@ The core currently consists of the following features:
     - [Body](Body-(IVOTPBody))
 - Data
     - [Public client](Public-client)
-    - [Internal exception](Internal exception)
+    - [Internal exception](Internal-exception)
     - Stash message
     - Public RSA
 - Algorithms
