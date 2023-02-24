@@ -1,6 +1,6 @@
 The stash DB is responsable for storing messages (at least the linkt to it) and its metadata.
 
-The SDB is designed to create a table for each new  created.(Sharding)
+The SDB is designed to create a table for each new user, chat, or channel created.(Sharding)
 
 Additionality each message incoming will be be separated from the DB and stored somewhere else for more security. The DB only holds the link to the file.
 
