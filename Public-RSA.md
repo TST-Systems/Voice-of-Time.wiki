@@ -1,0 +1,1 @@
+The public RSA class is being used for only storing the public parts of an RSA key. This is only used for storing public keys of other users besides the own key. This is also implemented in other classes for preventing users to send private information to another clients or the server.
