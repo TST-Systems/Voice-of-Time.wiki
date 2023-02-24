@@ -10,7 +10,7 @@ Example:
 
 Each user, chat, or channel has its own shard
 
-![Each user, chat, or channel has its own shard](https://user-images.githubusercontent.com/72736935/221205500-7ef86388-9a82-440d-9016-debb17948f4a.png)
+![image](https://user-images.githubusercontent.com/72736935/221207375-4377e299-9695-4def-84ac-c76af1bf6a52.png)
 
 ---
 
