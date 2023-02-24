@@ -10,5 +10,5 @@ The constants file consists of the following parts:
 - Body type register -> used by [bodies](Body-(IVOTPBody))
 - Request type register -> used by request [headers](Header-(IVOTPHeader))
 - Data handling register -> used by [stash messages](Stash-message)
-- Receipt status register -> used by [Client](Client) to give [stashed messages](Stash-message) a status
+- Receipt status register -> used by [client](Client) to give [stashed messages](Stash-message) a status
 - Internal exception code register -> used by [internal exception](Internal-exception)
