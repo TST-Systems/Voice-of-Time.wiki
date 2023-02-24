@@ -3,3 +3,7 @@
 - [Server](Server)
 - [Core](Core)
     - [Package](Package-(VOTP))
+    - [Data](Core)
+    - [Algorithms](Core)
+    - [Text Chat](Text-Chat)
+    - [Constants](Constants)
