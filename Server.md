@@ -6,3 +6,5 @@ The server consists of the following features:
     - Connection handler
 - Client request handler
 - [DB](Server-DB)
+    - [Shared DB](Shared-DB)
+    - [Stash DB](Stash-DB)
