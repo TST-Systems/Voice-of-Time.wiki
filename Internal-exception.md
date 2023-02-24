@@ -4,4 +4,4 @@ There it can be used for throwing errors or handling it **without a try catch** 
 
 Additionally, the exception has the possibility to send a message too for more detailed information about the error.
 
-**Error codes must be registered in the constants.**
+**Error codes must be registered in the [constants](Constants).**
