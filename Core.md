@@ -7,8 +7,8 @@ The core currently consists of the following features:
 - Data
     - [Public client](Public-client)
     - [Internal exception](Internal-exception)
-    - Stash message
-    - Public RSA
+    - [Stash message](Stash-message)
+    - [Public RSA](Public-RSA)
 - Algorithms
     - Base 36
     - Loading bar
