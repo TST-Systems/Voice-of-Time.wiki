@@ -1,4 +1,4 @@
-- [Home](wiki)
+- [Home](https://github.com/TST-Systems/Voice-of-Time/wiki)
 - [Client](Client)
 - [Server](Server)
     - [Connection listener](Connection-listener)
