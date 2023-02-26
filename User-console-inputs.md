@@ -10,7 +10,7 @@ Currently their are several commands wiche serve different functionalities:
 | CONNECT     | connect to a server (Register/Log in)                                          |
 | DISCONNECT  | disconnect from a sever all all of them                                        |
 | EXIT        | close the programm                                                             |
-| HELP        | print  all commands ore get more info about a single command                   |
+| HELP        | print  all commands or get more info about a single command                    |
 | SELECT      | select the current active connection when 2 or more connection are established |
 | STASH       | sync with the server to get all data like invites / message etc.               |
 | USERS       | get informations about other users                                             |
